@@ -1,0 +1,137 @@
+{
+ "_about": "How PatchGap names components in SBOMs (patchgap/sbom.py). type: the CycloneDX component type (SPDX primaryPackagePurpose follows it). cpe: the NVD CPE 2.3 vendor and product, only where NVD's own CVE records name the product that way; cpe_source lists such records. No component has a package URL: upstream builds inside firmware belong to no package manager, so no purl type is documented for them.",
+ "apache_httpd": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:apache:http_server",
+  "cpe_source": "NVD CVE records: CVE-2019-0211, CVE-2021-41773 and 3 more KEV CVEs"
+ },
+ "apache_mod_rewrite": {
+  "type": "library"
+ },
+ "bash": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:gnu:bash",
+  "cpe_source": "NVD CVE records: CVE-2014-6271, CVE-2014-6278 and 1 more KEV CVE"
+ },
+ "boa": {
+  "type": "application"
+ },
+ "busybox": {
+  "type": "application"
+ },
+ "curl": {
+  "type": "application"
+ },
+ "dnsmasq": {
+  "type": "application"
+ },
+ "dropbear": {
+  "type": "application"
+ },
+ "expat": {
+  "type": "library"
+ },
+ "glibc": {
+  "type": "library",
+  "cpe": "cpe:2.3:a:gnu:glibc",
+  "cpe_source": "NVD CVE records: CVE-2023-4911"
+ },
+ "goahead": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:embedthis:goahead",
+  "cpe_source": "NVD CVE records: CVE-2017-17562"
+ },
+ "hostapd": {
+  "type": "application"
+ },
+ "libpng": {
+  "type": "library"
+ },
+ "libupnp": {
+  "type": "library"
+ },
+ "lighttpd": {
+  "type": "application"
+ },
+ "linux_kernel": {
+  "type": "operating-system",
+  "cpe": "cpe:2.3:o:linux:linux_kernel",
+  "cpe_source": "NVD CVE records: CVE-2010-3904, CVE-2013-2094 and 30 more KEV CVEs"
+ },
+ "lua": {
+  "type": "application"
+ },
+ "mbedtls": {
+  "type": "library"
+ },
+ "mini_httpd": {
+  "type": "application"
+ },
+ "minidlna": {
+  "type": "application"
+ },
+ "miniupnpd": {
+  "type": "application"
+ },
+ "nginx": {
+  "type": "application"
+ },
+ "openssh": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:openbsd:openssh",
+  "cpe_source": "NVD CVE records: CVE-2026-123158"
+ },
+ "openssl": {
+  "type": "library",
+  "cpe": "cpe:2.3:a:openssl:openssl",
+  "cpe_source": "NVD CVE records: CVE-2014-0160"
+ },
+ "openvpn": {
+  "type": "application"
+ },
+ "php": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:php:php",
+  "cpe_source": "NVD CVE records: CVE-2012-1823, CVE-2019-11043 and 3 more KEV CVEs"
+ },
+ "proftpd": {
+  "type": "application"
+ },
+ "samba": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:samba:samba",
+  "cpe_source": "NVD CVE records: CVE-2017-7494"
+ },
+ "sqlite": {
+  "type": "library"
+ },
+ "sudo": {
+  "type": "application",
+  "cpe": "cpe:2.3:a:sudo_project:sudo",
+  "cpe_source": "NVD CVE records: CVE-2021-3156, CVE-2025-32463"
+ },
+ "thttpd": {
+  "type": "application"
+ },
+ "u-boot": {
+  "type": "firmware"
+ },
+ "uclibc": {
+  "type": "library"
+ },
+ "uhttpd": {
+  "type": "application"
+ },
+ "vsftpd": {
+  "type": "application"
+ },
+ "wolfssl": {
+  "type": "library"
+ },
+ "wpa_supplicant": {
+  "type": "application"
+ },
+ "zlib": {
+  "type": "library"
+ }
+}

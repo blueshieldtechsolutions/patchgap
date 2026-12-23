@@ -1,0 +1,85 @@
+{
+ "_about": "Corrections to NVD's ranges in kev_rules.json, applied whenever the rules are loaded (patchgap.vermatch.load_rules), so refreshing kev_rules.json from NVD keeps them. Each entry replaces the ranges of one CVE and says why. A range with no_fix ends where a series stops, not at a fixed version.",
+ "CVE-2014-6271": {
+  "why": "NVD lists every bash up to 4.3 without patch levels, but firmware reports bash with its patch level (3.2.57), and GNU fixed each series with a numbered patch (ftp.gnu.org/gnu/bash/bash-X.Y-patches). Series older than 2.05b never got the fix. Fixed by patches 2.05b-008, 3.0-017, 3.1-018, 3.2-052, 4.0-039, 4.1-012, 4.2-048 and 4.3-025.",
+  "ranges": [
+   {
+    "versionEndExcluding": "2.05b",
+    "no_fix": true
+   },
+   {
+    "versionStartIncluding": "2.05b",
+    "versionEndExcluding": "2.05b.8"
+   },
+   {
+    "versionStartIncluding": "3.0",
+    "versionEndExcluding": "3.0.17"
+   },
+   {
+    "versionStartIncluding": "3.1",
+    "versionEndExcluding": "3.1.18"
+   },
+   {
+    "versionStartIncluding": "3.2",
+    "versionEndExcluding": "3.2.52"
+   },
+   {
+    "versionStartIncluding": "4.0",
+    "versionEndExcluding": "4.0.39"
+   },
+   {
+    "versionStartIncluding": "4.1",
+    "versionEndExcluding": "4.1.12"
+   },
+   {
+    "versionStartIncluding": "4.2",
+    "versionEndExcluding": "4.2.48"
+   },
+   {
+    "versionStartIncluding": "4.3",
+    "versionEndExcluding": "4.3.25"
+   }
+  ]
+ },
+ "CVE-2014-7169": {
+  "why": "NVD lists every bash up to 4.3 without patch levels, but firmware reports bash with its patch level (3.2.57), and GNU fixed each series with a numbered patch (ftp.gnu.org/gnu/bash/bash-X.Y-patches). Series older than 2.05b never got the fix. Fixed by patches 2.05b-009, 3.0-018, 3.1-019, 3.2-053, 4.0-040, 4.1-013, 4.2-049 and 4.3-026.",
+  "ranges": [
+   {
+    "versionEndExcluding": "2.05b",
+    "no_fix": true
+   },
+   {
+    "versionStartIncluding": "2.05b",
+    "versionEndExcluding": "2.05b.9"
+   },
+   {
+    "versionStartIncluding": "3.0",
+    "versionEndExcluding": "3.0.18"
+   },
+   {
+    "versionStartIncluding": "3.1",
+    "versionEndExcluding": "3.1.19"
+   },
+   {
+    "versionStartIncluding": "3.2",
+    "versionEndExcluding": "3.2.53"
+   },
+   {
+    "versionStartIncluding": "4.0",
+    "versionEndExcluding": "4.0.40"
+   },
+   {
+    "versionStartIncluding": "4.1",
+    "versionEndExcluding": "4.1.13"
+   },
+   {
+    "versionStartIncluding": "4.2",
+    "versionEndExcluding": "4.2.49"
+   },
+   {
+    "versionStartIncluding": "4.3",
+    "versionEndExcluding": "4.3.26"
+   }
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "_about": "The package version in which Debian fixed each CISA KEV bug, copied from the 'fixed versions' table of https://security-tracker.debian.org/tracker/<CVE> on 2026-12-22. releases: Debian release number to fixed version; unstable: the fix for releases without a line of their own. Releases Debian lists as not affected, and packages it lists as unfixed, are left out: they give no verdict. Used by patchgap/distro.py.",
+ "_read": "2026-12-22",
+ "CVE-2012-1823": {
+  "php5": {
+   "releases": {
+    "6": "5.3.3-7+squeeze9"
+   },
+   "unstable": "5.4.3-1"
+  }
+ },
+ "CVE-2014-0160": {
+  "openssl": {
+   "releases": {
+    "7": "1.0.1e-2+deb7u5"
+   },
+   "unstable": "1.0.1g-1"
+  }
+ },
+ "CVE-2014-6271": {
+  "bash": {
+   "releases": {
+    "6": "4.1-3+deb6u1",
+    "7": "4.2+dfsg-0.1+deb7u1"
+   },
+   "unstable": "4.3-9.1"
+  }
+ },
+ "CVE-2014-6278": {
+  "bash": {
+   "releases": {
+    "6": "4.1-3+deb6u2",
+    "7": "4.2+dfsg-0.1+deb7u3"
+   },
+   "unstable": "4.3-9.2"
+  }
+ },
+ "CVE-2014-7169": {
+  "bash": {
+   "releases": {
+    "6": "4.1-3+deb6u2",
+    "7": "4.2+dfsg-0.1+deb7u3"
+   },
+   "unstable": "4.3-9.2"
+  }
+ },
+ "CVE-2017-7494": {
+  "samba": {
+   "releases": {
+    "7": "2:3.6.6-6+deb7u13",
+    "8": "2:4.2.14+dfsg-0+deb8u6"
+   },
+   "unstable": "2:4.5.8+dfsg-2"
+  }
+ },
+ "CVE-2019-0211": {
+  "apache2": {
+   "releases": {
+    "9": "2.4.25-3+deb9u7"
+   },
+   "unstable": "2.4.38-3"
+  }
+ },
+ "CVE-2019-11043": {
+  "php5": {
+   "releases": {
+    "8": "5.6.40+dfsg-0+deb8u7"
+   }
+  },
+  "php7.0": {
+   "releases": {
+    "9": "7.0.33-0+deb9u6"
+   }
+  },
+  "php7.3": {
+   "releases": {
+    "10": "7.3.11-1~deb10u1"
+   },
+   "unstable": "7.3.11-1~deb10u1"
+  }
+ },
+ "CVE-2021-3156": {
+  "sudo": {
+   "releases": {
+    "9": "1.8.19p1-2.1+deb9u3",
+    "10": "1.8.27-1+deb10u3"
+   },
+   "unstable": "1.9.5p1-1.1"
+  }
+ },
+ "CVE-2021-41773": {
+  "apache2": {
+   "unstable": "2.4.50-1"
+  }
+ },
+ "CVE-2021-42013": {
+  "apache2": {
+   "unstable": "2.4.51-1"
+  }
+ },
+ "CVE-2023-4911": {
+  "glibc": {
+   "releases": {
+    "11": "2.31-13+deb11u7",
+    "12": "2.36-9+deb12u3"
+   },
+   "unstable": "2.37-12"
+  }
+ },
+ "CVE-2024-38474": {
+  "apache2": {
+   "releases": {
+    "11": "2.4.61-1~deb11u1",
+    "12": "2.4.61-1~deb12u1"
+   },
+   "unstable": "2.4.60-1"
+  }
+ },
+ "CVE-2024-38475": {
+  "apache2": {
+   "releases": {
+    "11": "2.4.61-1~deb11u1",
+    "12": "2.4.61-1~deb12u1"
+   },
+   "unstable": "2.4.60-1"
+  }
+ },
+ "CVE-2025-32463": {
+  "sudo": {
+   "unstable": "1.9.16p2-3"
+  }
+ },
+ "CVE-2026-109618": {
+  "php8.2": {
+   "releases": {
+    "12": "8.2.35-1~deb12u1"
+   }
+  },
+  "php8.4": {
+   "releases": {
+    "13": "8.4.27-1~deb13u1"
+   },
+   "unstable": "8.4.27-1"
+  }
+ },
+ "CVE-2026-109619": {
+  "php8.2": {
+   "releases": {
+    "12": "8.2.35-1~deb12u1"
+   }
+  },
+  "php8.4": {
+   "releases": {
+    "13": "8.4.27-1~deb13u1"
+   },
+   "unstable": "8.4.27-1"
+  }
+ }
+}

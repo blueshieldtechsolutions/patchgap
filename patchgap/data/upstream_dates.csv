@@ -1,0 +1,333 @@
+component,version,release_date,source
+apache_httpd,2.2.3,2006-07-27,https://archive.apache.org/dist/httpd/
+apache_httpd,2.2.27,2014-03-18,https://archive.apache.org/dist/httpd/
+apache_httpd,2.4.25,2016-12-19,https://archive.apache.org/dist/httpd/
+apache_httpd,2.4.65,2025-07-23,https://archive.apache.org/dist/httpd/
+bash,3.2.57,2014-10-05,https://ftp.gnu.org/gnu/bash/bash-3.2-patches/
+bash,4.3.30,2014-10-05,https://ftp.gnu.org/gnu/bash/bash-4.3-patches/
+bash,4.4.12,2017-01-27,https://ftp.gnu.org/gnu/bash/bash-4.4-patches/
+bash,5.2.0,2022-09-26,https://ftp.gnu.org/gnu/bash/
+bash,5.2.15,2022-12-13,https://ftp.gnu.org/gnu/bash/bash-5.2-patches/
+bash,5.2.37,2024-09-23,https://ftp.gnu.org/gnu/bash/bash-5.2-patches/
+busybox,1.14.1,2009-05-27,https://busybox.net/downloads/
+busybox,1.17.4,2010-11-22,https://busybox.net/downloads/
+busybox,1.18.4,2011-03-13,https://busybox.net/downloads/
+busybox,1.19.4,2012-02-04,https://busybox.net/downloads/
+busybox,1.20.2,2012-07-02,https://busybox.net/downloads/
+busybox,1.22.1,2014-01-20,https://busybox.net/downloads/
+busybox,1.24.1,2015-10-24,https://busybox.net/downloads/
+busybox,1.24.2,2016-03-17,https://busybox.net/downloads/
+busybox,1.25.1,2016-10-07,https://busybox.net/downloads/
+busybox,1.27.2,2017-08-17,https://busybox.net/downloads/
+busybox,1.30.1,2019-02-14,https://busybox.net/downloads/
+busybox,1.31.1,2019-10-25,https://busybox.net/downloads/
+busybox,1.34.1,2021-09-30,https://busybox.net/downloads/
+busybox,1.35.0,2021-12-26,https://busybox.net/downloads/
+busybox,1.36.0,2023-01-03,https://busybox.net/downloads/
+busybox,1.36.1,2023-05-18,https://busybox.net/downloads/
+busybox,1.37.0,2024-09-26,https://busybox.net/downloads/
+busybox,1.38.0,2026-05-13,https://busybox.net/downloads/
+curl,7.18.2,2008-06-04,https://curl.se/docs/releases.html
+curl,7.29.0,2013-02-06,https://curl.se/docs/releases.html
+curl,7.36.0,2014-03-26,https://curl.se/docs/releases.html
+curl,7.40.0,2015-01-08,https://curl.se/docs/releases.html
+curl,7.51.0,2016-11-02,https://curl.se/docs/releases.html
+curl,7.52.1,2016-12-23,https://curl.se/docs/releases.html
+curl,7.56.1,2017-10-23,https://curl.se/docs/releases.html
+curl,7.57.0,2017-11-29,https://curl.se/docs/releases.html
+curl,7.62.0,2018-10-31,https://curl.se/docs/releases.html
+curl,7.64.0,2019-02-06,https://curl.se/docs/releases.html
+curl,7.65.2,2019-07-17,https://curl.se/docs/releases.html
+curl,7.65.3,2019-07-19,https://curl.se/docs/releases.html
+curl,7.66.0,2019-09-11,https://curl.se/docs/releases.html
+curl,7.68.0,2020-01-08,https://curl.se/docs/releases.html
+curl,7.70.0,2020-04-29,https://curl.se/docs/releases.html
+curl,7.71.1,2020-07-01,https://curl.se/docs/releases.html
+curl,7.75.0,2021-02-03,https://curl.se/docs/releases.html
+curl,7.79.1,2021-09-22,https://curl.se/docs/releases.html
+curl,7.84.0,2022-06-27,https://curl.se/docs/releases.html
+curl,7.85.0,2022-08-31,https://curl.se/docs/releases.html
+curl,7.88.1,2023-02-20,https://curl.se/docs/releases.html
+curl,8.0.1,2023-03-20,https://curl.se/docs/releases.html
+curl,8.4.0,2023-10-11,https://curl.se/docs/releases.html
+curl,8.5.0,2023-12-06,https://curl.se/docs/releases.html
+curl,8.6.0,2024-01-31,https://curl.se/docs/releases.html
+curl,8.7.0,2024-03-27,https://curl.se/docs/releases.html
+curl,8.12.1,2025-02-13,https://curl.se/docs/releases.html
+curl,8.14.1,2025-06-04,https://curl.se/docs/releases.html
+curl,8.15.0,2025-07-16,https://curl.se/docs/releases.html
+curl,8.18.0,2026-01-07,https://curl.se/docs/releases.html
+curl,8.21.0,2026-06-24,https://curl.se/docs/releases.html
+curl,8.22.0,2026-09-02,https://curl.se/docs/releases.html
+dnsmasq,2.45,2008-07-20,https://thekelleys.org.uk/dnsmasq/archive/
+dnsmasq,2.62,2012-06-06,https://thekelleys.org.uk/dnsmasq/archive/
+dnsmasq,2.66,2013-04-17,https://thekelleys.org.uk/dnsmasq/archive/
+dnsmasq,2.78,2017-10-02,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.79,2018-03-18,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.80,2018-10-18,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.83,2021-01-19,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.84,2021-01-25,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.85,2021-04-07,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.88,2022-12-04,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.90,2024-02-13,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.92,2026-01-14,https://thekelleys.org.uk/dnsmasq/
+dnsmasq,2.93,2026-06-04,https://thekelleys.org.uk/dnsmasq/
+dropbear,2015.68,2015-08-08,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2016.74,2016-07-21,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2018.76,2018-02-27,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2019.78,2019-03-27,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2020.81,2020-10-29,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2022.82,2022-04-01,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2022.83,2022-11-14,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2024.86,2024-10-22,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2025.88,2025-05-07,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2025.89,2025-12-16,https://matt.ucc.asn.au/dropbear/CHANGES
+dropbear,2026.94,2026-07-23,https://matt.ucc.asn.au/dropbear/CHANGES
+expat,2.0.1,2007-06-05,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.1.0,2012-03-24,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.2.0,2016-06-21,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.2.8,2019-09-13,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.2.9,2019-09-25,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.4.1,2021-05-23,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.5.0,2022-10-25,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.6.1,2024-02-29,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.6.2,2024-03-13,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.6.3,2024-09-04,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.7.4,2026-01-31,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.8.2,2026-06-25,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.8.3,2026-08-10,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.8.4,2026-08-31,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+expat,2.9.0,2026-10-05,https://raw.githubusercontent.com/libexpat/libexpat/master/expat/Changes
+glibc,2.11,2009-11-03,https://ftp.gnu.org/gnu/glibc/
+glibc,2.18,2013-08-12,https://ftp.gnu.org/gnu/glibc/
+glibc,2.19,2014-02-07,https://ftp.gnu.org/gnu/glibc/
+glibc,2.20,2014-09-07,https://ftp.gnu.org/gnu/glibc/
+glibc,2.21,2015-02-06,https://ftp.gnu.org/gnu/glibc/
+glibc,2.23,2016-02-19,https://ftp.gnu.org/gnu/glibc/
+glibc,2.24,2016-08-04,https://ftp.gnu.org/gnu/glibc/
+glibc,2.26,2017-08-02,https://ftp.gnu.org/gnu/glibc/
+glibc,2.30,2019-08-01,https://ftp.gnu.org/gnu/glibc/
+glibc,2.34,2021-08-01,https://ftp.gnu.org/gnu/glibc/
+glibc,2.35,2022-02-03,https://ftp.gnu.org/gnu/glibc/
+glibc,2.36,2022-08-01,https://ftp.gnu.org/gnu/glibc/
+glibc,2.38,2023-07-31,https://ftp.gnu.org/gnu/glibc/
+glibc,2.39,2024-01-31,https://ftp.gnu.org/gnu/glibc/
+glibc,2.41,2025-01-29,https://ftp.gnu.org/gnu/glibc/
+glibc,2.42,2025-07-28,https://ftp.gnu.org/gnu/glibc/
+hostapd,2.0,2013-01-12,https://w1.fi/releases/
+hostapd,2.1,2014-02-04,https://w1.fi/releases/
+hostapd,2.5,2015-09-27,https://w1.fi/releases/
+hostapd,2.6,2016-10-02,https://w1.fi/releases/
+hostapd,2.7,2018-12-02,https://w1.fi/releases/
+hostapd,2.8,2019-04-21,https://w1.fi/releases/
+hostapd,2.9,2019-08-07,https://w1.fi/releases/
+libpng,1.2.50,2012-07-10,https://sourceforge.net/projects/libpng/files/libpng12/older-releases/1.2.50/
+libpng,1.4.16,2015-03-19,https://raw.githubusercontent.com/pnggroup/libpng/libpng14/CHANGES
+libpng,1.5.13,2012-09-27,https://raw.githubusercontent.com/pnggroup/libpng/libpng15/CHANGES
+libpng,1.6.35,2018-07-15,https://raw.githubusercontent.com/pnggroup/libpng/libpng16/CHANGES
+libpng,1.6.36,2018-12-01,https://raw.githubusercontent.com/pnggroup/libpng/libpng16/CHANGES
+libpng,1.6.37,2019-04-14,https://raw.githubusercontent.com/pnggroup/libpng/libpng16/CHANGES
+libpng,1.6.43,2024-02-23,https://raw.githubusercontent.com/pnggroup/libpng/libpng16/CHANGES
+libupnp,1.6.19,2013-11-15,https://github.com/pupnp/pupnp/releases/tag/release-1.6.19 (git tag date)
+libupnp,1.6.21,2016-12-20,https://github.com/pupnp/pupnp/releases/tag/release-1.6.21
+libupnp,1.6.22,2017-05-30,https://api.github.com/repos/pupnp/pupnp/releases/tags/release-1.6.22
+libupnp,1.8.4,2019-12-05,https://github.com/pupnp/pupnp/releases/tag/release-1.8.4
+lighttpd,1.4.30,2011-12-18,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.32,2012-11-21,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.39,2016-01-02,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.45,2017-01-14,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.49,2018-03-12,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.54,2019-05-27,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.55,2020-02-01,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.56,2020-11-29,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.67,2022-09-18,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.76,2024-04-12,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.79,2025-04-04,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+lighttpd,1.4.82,2025-09-12,https://download.lighttpd.net/lighttpd/releases-1.4.x/
+linux_kernel,2.6.31,2009-09-09,https://cdn.kernel.org/pub/linux/kernel/v2.6/
+linux_kernel,2.6.32.13,2010-05-12,https://cdn.kernel.org/pub/linux/kernel/v2.6/
+linux_kernel,2.6.32.68,2015-09-18,https://cdn.kernel.org/pub/linux/kernel/v2.6/longterm/v2.6.32/
+linux_kernel,2.6.32.71,2016-03-12,https://cdn.kernel.org/pub/linux/kernel/v2.6/longterm/v2.6.32/
+linux_kernel,2.6.34.12,2012-05-18,https://cdn.kernel.org/pub/linux/kernel/v2.6/longterm/v2.6.34/
+linux_kernel,2.6.36.4,2011-02-17,https://cdn.kernel.org/pub/linux/kernel/v2.6/
+linux_kernel,3.3.8,2012-06-04,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.6.5,2012-10-31,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.10.0,2013-06-30,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.10.14,2013-10-01,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.10.20,2013-11-20,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.10.39,2014-05-06,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.14.65,2016-03-16,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,3.18.24,2015-11-03,https://cdn.kernel.org/pub/linux/kernel/v3.x/
+linux_kernel,4.1.16,2016-01-23,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.1.51,2018-03-28,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.1.52,2018-05-29,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.60,2017-04-08,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.94,2017-10-21,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.153,2018-08-28,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.198,2019-10-29,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.218,2020-04-02,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.241,2020-10-29,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.4.302,2022-02-03,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.0,2016-12-11,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.44,2017-08-16,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.65,2017-11-24,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.79,2018-01-31,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.84,2018-02-25,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.9.241,2020-10-29,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.14.0,2017-11-12,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.14.4,2017-12-05,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.14.54,2018-07-08,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.14.115,2019-05-02,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.19.68,2019-08-25,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.19.91,2019-12-21,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.19.148,2020-09-26,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.19.152,2020-10-17,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,4.19.183,2021-03-24,https://cdn.kernel.org/pub/linux/kernel/v4.x/
+linux_kernel,5.4.74,2020-11-01,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.4.188,2022-03-28,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.4.213,2022-09-15,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.4.281,2024-07-27,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.6.3,2020-04-08,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.10.60,2021-08-18,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.10.61,2021-08-26,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.10.107,2022-03-19,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.10.168,2023-02-15,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.15.0,2021-10-31,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.15.72,2022-10-05,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.15.139,2023-11-20,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.15.153,2024-03-27,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,5.15.167,2024-09-12,https://cdn.kernel.org/pub/linux/kernel/v5.x/
+linux_kernel,6.6.32,2024-05-25,https://cdn.kernel.org/pub/linux/kernel/v6.x/
+linux_kernel,6.6.89,2025-05-02,https://cdn.kernel.org/pub/linux/kernel/v6.x/
+linux_kernel,6.12.71,2026-02-12,https://cdn.kernel.org/pub/linux/kernel/v6.x/
+lua,5.1.2,2007-03-29,https://www.lua.org/ftp/
+lua,5.1.4,2008-08-18,https://www.lua.org/ftp/
+lua,5.1.5,2012-02-13,https://www.lua.org/ftp/
+lua,5.2.3,2013-11-11,https://www.lua.org/ftp/
+lua,5.4.6,2023-05-02,https://www.lua.org/ftp/
+lua,5.4.8,2025-05-21,https://www.lua.org/ftp/
+mbedtls,2.16.0,2018-12-24,https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-2.16.0
+mbedtls,2.16.6,2020-04-14,https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-2.16.6
+mbedtls,2.16.10,2021-03-12,https://github.com/Mbed-TLS/mbedtls/releases/tag/v2.16.10
+mbedtls,2.24.0,2020-09-01,https://github.com/Mbed-TLS/mbedtls/releases/tag/v2.24.0
+mbedtls,2.28.1,2022-07-11,https://github.com/Mbed-TLS/mbedtls/releases/tag/v2.28.1
+mbedtls,2.28.9,2024-08-30,https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-2.28.9
+mbedtls,3.1.0,2021-12-17,https://github.com/Mbed-TLS/mbedtls/releases/tag/v3.1.0
+mbedtls,3.6.4,2025-06-30,https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-3.6.4
+mbedtls,3.6.7,2026-07-07,https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-3.6.7
+minidlna,1.0.24,2012-02-14,https://sourceforge.net/p/minidlna/git/ci/master/tree/NEWS?format=raw
+minidlna,1.1.2,2014-03-06,https://sourceforge.net/p/minidlna/git/ci/master/tree/NEWS?format=raw
+minidlna,1.2.1,2017-08-24,https://sourceforge.net/p/minidlna/git/ci/master/tree/NEWS?format=raw
+minidlna,1.3.3,2023-06-01,https://sourceforge.net/p/minidlna/git/ci/master/tree/NEWS?format=raw
+miniupnpd,1.8,2013-02-06,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.0,2016-04-19,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.1,2018-05-08,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.2.0,2020-10-31,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.3.0,2022-01-23,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.3.3,2023-02-17,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+miniupnpd,2.3.8,2025-04-03,https://raw.githubusercontent.com/miniupnp/miniupnp/master/miniupnpd/Changelog.txt
+nginx,1.14.2,2018-12-04,https://nginx.org/download/
+nginx,1.20.1,2021-05-25,https://nginx.org/download/
+nginx,1.22.0,2022-05-24,https://nginx.org/download/
+nginx,1.22.1,2022-10-19,https://nginx.org/download/
+nginx,1.30.7,2026-11-11,https://nginx.org/download/
+openssh,3.5p1,2002-10-14,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,4.3p2,2006-02-10,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,6.7p1,2014-10-06,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,7.6p1,2017-10-03,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,8.4p1,2020-09-27,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,9.2p1,2023-02-02,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,9.6p1,2023-12-18,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,10.0p2,2025-04-09,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,10.3p1,2026-04-02,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,10.4p1,2026-07-06,https://www.openssh.org/releasenotes.html
+openssh,10.6p1,2026-10-06,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssh,10.6p2,2026-11-05,https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/
+openssl,1.0.1t,2016-05-03,release date inside the OpenSSL version string
+openssl,1.0.2a,2015-03-19,release date inside the OpenSSL version string
+openssl,1.0.2h,2016-05-03,release date inside the OpenSSL version string
+openssl,1.0.2j,2016-09-26,release date inside the OpenSSL version string
+openssl,1.0.2l,2017-05-25,release date inside the OpenSSL version string
+openssl,1.0.2r,2019-02-26,release date inside the OpenSSL version string
+openssl,1.0.2u,2019-12-20,release date inside the OpenSSL version string
+openssl,1.1.1b,2019-02-26,release date inside the OpenSSL version string
+openssl,1.1.1d,2019-09-10,release date inside the OpenSSL version string
+openssl,1.1.1g,2020-04-21,release date inside the OpenSSL version string
+openssl,1.1.1n,2022-03-15,release date inside the OpenSSL version string
+openssl,1.1.1s,2022-11-01,release date inside the OpenSSL version string
+openssl,1.1.1t,2023-02-07,release date inside the OpenSSL version string
+openssl,3.0.20,2026-04-07,https://openssl-library.org/news/openssl-3.0-notes/
+openssl,3.3.2,2024-09-03,release date inside the OpenSSL version string
+openssl,3.5.8,2026-08-25,release date inside the OpenSSL version string
+openvpn,2.1.3,2010-08-20,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.1/ChangeLog
+openvpn,2.3.1,2013-03-29,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.3/ChangeLog
+openvpn,2.4.6,2018-04-19,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.4/ChangeLog
+openvpn,2.4.7,2019-02-18,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.4/ChangeLog
+openvpn,2.4.9,2020-04-16,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.4/ChangeLog
+openvpn,2.4.11,2021-04-20,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.4/ChangeLog
+openvpn,2.4.12,2022-03-16,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.4/ChangeLog
+openvpn,2.6.8,2023-11-17,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/ChangeLog
+openvpn,2.6.10,2024-03-20,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/ChangeLog
+openvpn,2.6.12,2024-07-17,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/ChangeLog
+openvpn,2.6.14,2025-04-02,https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/ChangeLog
+php,8.2.35,2026-10-22,https://www.php.net/ChangeLog-8.php
+proftpd,1.3.6,2017-04-10,https://github.com/proftpd/proftpd/releases/tag/v1.3.6 (git tag date)
+proftpd,1.3.8b,2023-12-20,https://github.com/proftpd/proftpd/releases/tag/v1.3.8b (git tag date)
+samba,3.0.23,2006-07-10,https://download.samba.org/pub/samba/stable/
+samba,4.1.7,2014-04-17,https://download.samba.org/pub/samba/stable/
+samba,4.8.0,2018-03-13,https://download.samba.org/pub/samba/stable/
+samba,4.15.13,2022-12-15,https://download.samba.org/pub/samba/stable/
+samba,4.20.0,2024-03-27,https://download.samba.org/pub/samba/stable/
+u-boot,2011.12,2011-12-23,https://github.com/u-boot/u-boot/releases/tag/v2011.12 (git tag date)
+u-boot,2012.07,2012-07-30,https://github.com/u-boot/u-boot/releases/tag/v2012.07 (git tag date)
+u-boot,2012.10,2012-10-15,https://github.com/u-boot/u-boot/releases/tag/v2012.10 (git tag date)
+u-boot,2013.10,2013-10-16,https://github.com/u-boot/u-boot/releases/tag/v2013.10 (git tag date)
+u-boot,2014.04,2014-04-14,https://github.com/u-boot/u-boot/releases/tag/v2014.04 (git tag date)
+u-boot,2015.01,2015-01-12,https://github.com/u-boot/u-boot/releases/tag/v2015.01 (git tag date)
+u-boot,2015.04,2015-04-13,https://github.com/u-boot/u-boot/releases/tag/v2015.04 (git tag date)
+u-boot,2015.07,2015-07-14,https://github.com/u-boot/u-boot/releases/tag/v2015.07 (git tag date)
+u-boot,2016.01,2016-01-12,https://github.com/u-boot/u-boot/releases/tag/v2016.01 (git tag date)
+u-boot,2016.07,2016-07-11,https://github.com/u-boot/u-boot/releases/tag/v2016.07 (git tag date)
+u-boot,2017.09,2017-09-11,https://github.com/u-boot/u-boot/releases/tag/v2017.09 (git tag date)
+u-boot,2018.03,2018-03-13,https://github.com/u-boot/u-boot/releases/tag/v2018.03 (git tag date)
+u-boot,2018.09,2018-09-10,https://github.com/u-boot/u-boot/releases/tag/v2018.09 (git tag date)
+u-boot,2019.04,2019-04-09,https://github.com/u-boot/u-boot/releases/tag/v2019.04 (git tag date)
+u-boot,2019.07,2019-07-08,https://github.com/u-boot/u-boot/releases/tag/v2019.07 (git tag date)
+u-boot,2021.07,2021-07-05,https://github.com/u-boot/u-boot/releases/tag/v2021.07 (git tag date)
+u-boot,2021.10,2021-10-04,https://github.com/u-boot/u-boot/releases/tag/v2021.10 (git tag date)
+u-boot,2022.04,2022-04-04,https://github.com/u-boot/u-boot/releases/tag/v2022.04 (git tag date)
+u-boot,2023.01,2023-01-09,https://github.com/u-boot/u-boot/releases/tag/v2023.01 (git tag date)
+u-boot,2023.04,2023-04-03,https://github.com/u-boot/u-boot/releases/tag/v2023.04 (git tag date)
+u-boot,2024.01,2024-01-08,https://github.com/u-boot/u-boot/releases/tag/v2024.01 (git tag date)
+u-boot,2024.07,2024-07-01,https://github.com/u-boot/u-boot/releases/tag/v2024.07 (git tag date)
+u-boot,2025.01,2025-01-07,https://github.com/u-boot/u-boot/releases/tag/v2025.01 (git tag date)
+u-boot,2025.10,2025-10-06,https://github.com/u-boot/u-boot/releases/tag/v2025.10 (git tag date)
+uclibc,0.9.33,2012-02-01,https://www.uclibc.org/downloads/
+uclibc,0.9.33.2,2012-05-15,https://www.uclibc.org/downloads/
+uclibc,1.0.9,2015-11-15,https://downloads.uclibc-ng.org/releases/1.0.9/
+uclibc,1.0.15,2016-05-29,https://downloads.uclibc-ng.org/releases/1.0.15/
+uclibc,1.0.22,2017-02-01,https://downloads.uclibc-ng.org/releases/1.0.22/
+uclibc,1.0.31,2018-11-14,https://downloads.uclibc-ng.org/releases/1.0.31/
+uclibc,1.0.34,2020-05-06,https://downloads.uclibc-ng.org/releases/1.0.34/
+uclibc,1.0.41,2022-05-20,https://downloads.uclibc-ng.org/releases/1.0.41/
+wolfssl,5.5.4,2022-12-21,https://github.com/wolfSSL/wolfssl/releases/tag/v5.5.4-stable
+wpa_supplicant,0.6.10,2010-01-12,https://w1.fi/releases/
+wpa_supplicant,2.0,2013-01-12,https://w1.fi/releases/
+wpa_supplicant,2.1,2014-02-04,https://w1.fi/releases/
+wpa_supplicant,2.5,2015-09-27,https://w1.fi/releases/
+wpa_supplicant,2.6,2016-10-02,https://w1.fi/releases/
+wpa_supplicant,2.7,2018-12-02,https://w1.fi/releases/
+wpa_supplicant,2.8,2019-04-21,https://w1.fi/releases/
+wpa_supplicant,2.9,2019-08-07,https://w1.fi/releases/
+wpa_supplicant,2.10,2022-01-16,https://w1.fi/releases/
+wpa_supplicant,2.11,2024-07-20,https://w1.fi/releases/
+zlib,1.1.4,2002-03-11,https://zlib.net/fossils/
+zlib,1.2.3,2005-07-18,https://zlib.net/fossils/
+zlib,1.2.5,2010-04-19,https://zlib.net/fossils/
+zlib,1.2.7,2012-05-02,https://zlib.net/fossils/
+zlib,1.2.8,2013-04-28,https://zlib.net/fossils/
+zlib,1.2.11,2017-01-15,https://zlib.net/fossils/
+zlib,1.2.12,2022-03-27,https://zlib.net/fossils/
+zlib,1.2.13,2022-10-12,https://zlib.net/fossils/
+zlib,1.3.1,2024-01-22,https://zlib.net/fossils/
+zlib,1.3.2,2026-02-17,https://zlib.net/fossils/

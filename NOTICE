@@ -1,0 +1,16 @@
+PatchGap
+Copyright 2026 The PatchGap Authors
+
+This product includes data from the Known Exploited Vulnerabilities Catalog
+published by the U.S. Cybersecurity and Infrastructure Security Agency (CISA):
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+
+This product uses the NVD API but is not endorsed or certified by the NVD.
+
+This product includes vulnerability publication dates and fix commit references from
+OSV.dev (https://osv.dev), available under the Creative Commons Attribution 4.0
+International License (https://creativecommons.org/licenses/by/4.0/).
+
+The tests include unmodified JSON schemas from the CycloneDX specification (Apache-2.0)
+and the SPDX specification 2.3 (https://creativecommons.org/licenses/by/3.0/). Sources are
+listed in tests/schemas/README.md.

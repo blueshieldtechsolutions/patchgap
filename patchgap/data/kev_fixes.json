@@ -1,0 +1,2041 @@
+{
+ "CVE-2010-3904": {
+  "fix_commits": [],
+  "fixes": {
+   "< 2.6.36": {
+    "released": "2010-10-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v2.6/",
+    "version": "2.6.36"
+   }
+  },
+  "published": null
+ },
+ "CVE-2012-1823": {
+  "fix_commits": [],
+  "fixes": {
+   "< 5.3.12": {
+    "released": null,
+    "source": null,
+    "version": "5.3.12"
+   },
+   ">= 5.4.0 and < 5.4.2": {
+    "released": null,
+    "source": null,
+    "version": "5.4.2"
+   }
+  },
+  "published": null
+ },
+ "CVE-2013-2094": {
+  "fix_commits": [],
+  "fixes": {
+   "< 3.0.75": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.0.75"
+   },
+   ">= 3.1 and < 3.2.45": {
+    "released": "2013-05-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.45"
+   },
+   ">= 3.3 and < 3.4.42": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.42"
+   },
+   ">= 3.5 and < 3.8.9": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.8.9"
+   }
+  },
+  "published": "2013-05-14"
+ },
+ "CVE-2013-2596": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 2.6.12 and < 3.0.75": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.0.75"
+   },
+   ">= 3.1 and < 3.2.45": {
+    "released": "2013-05-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.45"
+   },
+   ">= 3.3 and < 3.4.42": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.42"
+   },
+   ">= 3.5 and < 3.8.9": {
+    "released": "2013-04-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.8.9"
+   }
+  },
+  "published": "2013-04-13"
+ },
+ "CVE-2013-6282": {
+  "fix_commits": [],
+  "fixes": {
+   "< 3.2.54": {
+    "released": "2014-01-03",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.54"
+   },
+   ">= 3.3 and < 3.4.12": {
+    "released": "2012-10-02",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.12"
+   },
+   ">= 3.5 and < 3.5.5": {
+    "released": "2012-10-02",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.5.5"
+   }
+  },
+  "published": "2013-11-20"
+ },
+ "CVE-2014-0160": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 1.0.1 and < 1.0.1g": {
+    "released": null,
+    "source": null,
+    "version": "1.0.1g"
+   }
+  },
+  "published": "2014-04-07"
+ },
+ "CVE-2014-0196": {
+  "fix_commits": [],
+  "fixes": {
+   "> 2.6.31 and < 3.2.59": {
+    "released": "2014-05-18",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.59"
+   },
+   ">= 3.11 and < 3.12.20": {
+    "released": "2014-05-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.12.20"
+   },
+   ">= 3.13 and < 3.14.4": {
+    "released": "2014-05-13",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.14.4"
+   },
+   ">= 3.3 and < 3.4.91": {
+    "released": "2014-05-18",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.91"
+   },
+   ">= 3.5 and < 3.10.40": {
+    "released": "2014-05-13",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.10.40"
+   }
+  },
+  "published": "2014-05-07"
+ },
+ "CVE-2014-3153": {
+  "fix_commits": [],
+  "fixes": {
+   "< 3.2.60": {
+    "released": "2014-06-09",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.60"
+   },
+   ">= 3.11 and < 3.12.22": {
+    "released": "2014-06-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.12.22"
+   },
+   ">= 3.13 and < 3.14.6": {
+    "released": "2014-06-07",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.14.6"
+   },
+   ">= 3.3 and < 3.4.92": {
+    "released": "2014-06-07",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.92"
+   },
+   ">= 3.5 and < 3.10.42": {
+    "released": "2014-06-07",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.10.42"
+   }
+  },
+  "published": "2014-06-07"
+ },
+ "CVE-2014-6271": {
+  "fix_commits": [],
+  "fixes": {
+   "< 2.05b": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.0-patches/",
+    "version": "3.0.17"
+   },
+   ">= 2.05b and < 2.05b.8": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-2.05b-patches/",
+    "version": "2.05b.8"
+   },
+   ">= 3.0 and < 3.0.17": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.0-patches/",
+    "version": "3.0.17"
+   },
+   ">= 3.1 and < 3.1.18": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.1-patches/",
+    "version": "3.1.18"
+   },
+   ">= 3.2 and < 3.2.52": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.2-patches/",
+    "version": "3.2.52"
+   },
+   ">= 4.0 and < 4.0.39": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.0-patches/",
+    "version": "4.0.39"
+   },
+   ">= 4.1 and < 4.1.12": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.1-patches/",
+    "version": "4.1.12"
+   },
+   ">= 4.2 and < 4.2.48": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.2-patches/",
+    "version": "4.2.48"
+   },
+   ">= 4.3 and < 4.3.25": {
+    "released": "2014-09-24",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.3-patches/",
+    "version": "4.3.25"
+   }
+  },
+  "published": "2014-09-24"
+ },
+ "CVE-2014-6278": {
+  "fix_commits": [],
+  "fixes": {},
+  "published": "2014-09-30"
+ },
+ "CVE-2014-7169": {
+  "fix_commits": [],
+  "fixes": {
+   "< 2.05b": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-2.05b-patches/",
+    "version": "2.05b.9"
+   },
+   ">= 2.05b and < 2.05b.9": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-2.05b-patches/",
+    "version": "2.05b.9"
+   },
+   ">= 3.0 and < 3.0.18": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.0-patches/",
+    "version": "3.0.18"
+   },
+   ">= 3.1 and < 3.1.19": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.1-patches/",
+    "version": "3.1.19"
+   },
+   ">= 3.2 and < 3.2.53": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-3.2-patches/",
+    "version": "3.2.53"
+   },
+   ">= 4.0 and < 4.0.40": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.0-patches/",
+    "version": "4.0.40"
+   },
+   ">= 4.1 and < 4.1.13": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.1-patches/",
+    "version": "4.1.13"
+   },
+   ">= 4.2 and < 4.2.49": {
+    "released": "2014-09-28",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.2-patches/",
+    "version": "4.2.49"
+   },
+   ">= 4.3 and < 4.3.26": {
+    "released": "2014-09-26",
+    "source": "https://ftp.gnu.org/gnu/bash/bash-4.3-patches/",
+    "version": "4.3.26"
+   }
+  },
+  "published": "2014-09-25"
+ },
+ "CVE-2016-5195": {
+  "fix_commits": [
+   {
+    "commit": "19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   },
+   {
+    "commit": "19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619",
+    "repo": "https://github.com/torvalds/linux"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.22 and < 3.2.83": {
+    "released": "2016-10-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.83"
+   },
+   ">= 3.11 and < 3.12.66": {
+    "released": "2016-10-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.12.66"
+   },
+   ">= 3.13 and < 3.16.38": {
+    "released": "2016-10-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.16.38"
+   },
+   ">= 3.17 and < 3.18.44": {
+    "released": "2016-10-24",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.18.44"
+   },
+   ">= 3.19 and < 4.1.35": {
+    "released": "2016-10-24",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.1.35"
+   },
+   ">= 3.3 and < 3.4.113": {
+    "released": "2016-10-26",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.113"
+   },
+   ">= 3.5 and < 3.10.104": {
+    "released": "2016-10-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.10.104"
+   },
+   ">= 4.2 and < 4.4.26": {
+    "released": "2016-10-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.26"
+   },
+   ">= 4.5 and < 4.7.9": {
+    "released": "2016-10-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.7.9"
+   },
+   ">= 4.8 and < 4.8.3": {
+    "released": "2016-10-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.8.3"
+   }
+  },
+  "published": "2016-11-10"
+ },
+ "CVE-2017-1000253": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 2.6.25 and < 3.2.70": {
+    "released": "2015-08-07",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.2.70"
+   },
+   ">= 3.11 and < 3.12.43": {
+    "released": "2015-05-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.12.43"
+   },
+   ">= 3.13 and < 3.14.41": {
+    "released": "2015-05-06",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.14.41"
+   },
+   ">= 3.15 and < 3.16.35": {
+    "released": "2016-05-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.16.35"
+   },
+   ">= 3.17 and < 3.18.14": {
+    "released": "2015-05-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.18.14"
+   },
+   ">= 3.19 and < 3.19.7": {
+    "released": "2015-05-06",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.19.7"
+   },
+   ">= 3.3 and < 3.4.109": {
+    "released": "2015-09-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.4.109"
+   },
+   ">= 3.5 and < 3.10.77": {
+    "released": "2015-05-06",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.10.77"
+   },
+   ">= 4.0 and < 4.0.2": {
+    "released": "2015-05-06",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.0.2"
+   }
+  },
+  "published": "2017-10-05"
+ },
+ "CVE-2017-17562": {
+  "fix_commits": [],
+  "fixes": {
+   "< 3.6.5": {
+    "released": null,
+    "source": null,
+    "version": "3.6.5"
+   }
+  },
+  "published": null
+ },
+ "CVE-2017-7494": {
+  "fix_commits": [
+   {
+    "commit": "30812c414bb0ceb95abae08c35b94b2f97be4c5c",
+    "repo": "https://github.com/samba-team/samba"
+   },
+   {
+    "commit": "f0ec0c2c00e98d1c2197e8b0dc3211bff97129f5",
+    "repo": "https://github.com/samba-team/samba"
+   },
+   {
+    "commit": "558f8e68f299d2f844b94f9df92ab6e8015f3392",
+    "repo": "https://github.com/samba-team/samba"
+   },
+   {
+    "commit": "b0b0bf168a4d38dc78e1f5f6d9da0569d0e268ea",
+    "repo": "https://github.com/samba-team/samba"
+   }
+  ],
+  "fixes": {
+   ">= 3.5.0 and < 4.4.0": {
+    "released": "2016-03-22",
+    "source": "https://download.samba.org/pub/samba/stable/",
+    "version": "4.4.0"
+   },
+   ">= 4.4.0 and < 4.4.14": {
+    "released": "2017-05-23",
+    "source": "https://download.samba.org/pub/samba/stable/",
+    "version": "4.4.14"
+   },
+   ">= 4.5.0 and < 4.5.10": {
+    "released": "2017-05-23",
+    "source": "https://download.samba.org/pub/samba/stable/",
+    "version": "4.5.10"
+   },
+   ">= 4.6.0 and < 4.6.4": {
+    "released": "2017-05-23",
+    "source": "https://download.samba.org/pub/samba/stable/",
+    "version": "4.6.4"
+   }
+  },
+  "published": "2017-05-30"
+ },
+ "CVE-2018-14634": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 3.10 and <= 3.10.102": {
+    "released": "2016-08-28",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.10.103"
+   },
+   ">= 4.14 and <= 4.14.54": {
+    "released": "2018-07-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.55"
+   }
+  },
+  "published": "2018-09-25"
+ },
+ "CVE-2019-0211": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 2.4.17 and <= 2.4.38": {
+    "released": "2019-04-01",
+    "source": "https://httpd.apache.org/security/vulnerabilities_24.html",
+    "version": "2.4.39"
+   }
+  },
+  "published": "2019-04-08"
+ },
+ "CVE-2019-11043": {
+  "fix_commits": [
+   {
+    "commit": "326cd05dae2eb411d5fdacede8a4bfa7a0798182",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "d41dd0b518cd831c50d0f441aa5fc561d55bff66",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "335008f6b2040e34cc3253b83e4a6377a95d6e6c",
+    "repo": "https://github.com/php/php-src"
+   }
+  ],
+  "fixes": {
+   ">= 7.1.0 and < 7.1.33": {
+    "released": null,
+    "source": null,
+    "version": "7.1.33"
+   },
+   ">= 7.2.0 and < 7.2.24": {
+    "released": null,
+    "source": null,
+    "version": "7.2.24"
+   },
+   ">= 7.3.0 and < 7.3.11": {
+    "released": null,
+    "source": null,
+    "version": "7.3.11"
+   }
+  },
+  "published": "2019-10-28"
+ },
+ "CVE-2019-13272": {
+  "fix_commits": [
+   {
+    "commit": "64291f7db5bd8150a74ad2036f1037e6a0428df2",
+    "repo": "https://github.com/torvalds/linux"
+   },
+   {
+    "commit": "69973b830859bc6529a7a0468ba0d80ee5117826",
+    "repo": "https://github.com/torvalds/linux"
+   },
+   {
+    "commit": "6994eefb0053799d2e07cd140df6c2ea106c41ee",
+    "repo": "https://github.com/torvalds/linux"
+   }
+  ],
+  "fixes": {
+   ">= 3.16.52 and < 3.16.71": {
+    "released": "2019-07-24",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v3.x/",
+    "version": "3.16.71"
+   },
+   ">= 4.1.39 and < 4.2": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.185"
+   },
+   ">= 4.10 and < 4.14.133": {
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.133"
+   },
+   ">= 4.15 and < 4.19.58": {
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.58"
+   },
+   ">= 4.20 and < 5.1.17": {
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.1.17"
+   },
+   ">= 4.4.40 and < 4.4.185": {
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.185"
+   },
+   ">= 4.8.16 and < 4.9": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.185"
+   },
+   ">= 4.9.1 and < 4.9.185": {
+    "released": "2019-07-10",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.9.185"
+   }
+  },
+  "published": "2019-07-17"
+ },
+ "CVE-2021-22555": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 2.6.19 and < 4.4.267": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.267"
+   },
+   ">= 4.10 and < 4.14.231": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.231"
+   },
+   ">= 4.15 and < 4.19.188": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.188"
+   },
+   ">= 4.20 and < 5.4.113": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.113"
+   },
+   ">= 4.5 and < 4.9.267": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.9.267"
+   },
+   ">= 5.11 and < 5.12": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.4.267"
+   },
+   ">= 5.5 and < 5.10.31": {
+    "released": "2021-04-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.31"
+   }
+  },
+  "published": "2021-07-07"
+ },
+ "CVE-2021-22600": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 4.14.175 and < 4.14.259": {
+    "released": "2021-12-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.259"
+   },
+   ">= 4.19.114 and < 4.19.222": {
+    "released": "2021-12-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.222"
+   },
+   ">= 5.11 and < 5.15.11": {
+    "released": "2021-12-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.11"
+   },
+   ">= 5.4.29 and < 5.4.168": {
+    "released": "2021-12-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.168"
+   },
+   ">= 5.5.14 and < 5.10.88": {
+    "released": "2021-12-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.88"
+   }
+  },
+  "published": "2022-01-26"
+ },
+ "CVE-2021-3156": {
+  "fix_commits": [
+   {
+    "commit": "caa666c2dfa1f4286ccfbed5e512432665b72d3a",
+    "repo": "https://github.com/millert/sudo"
+   },
+   {
+    "commit": "10d072a320c885e2e805ef2e47fe7a2ebde68abc",
+    "repo": "https://github.com/millert/sudo"
+   },
+   {
+    "commit": "caa666c2dfa1f4286ccfbed5e512432665b72d3a",
+    "repo": "https://github.com/sudo-project/sudo"
+   },
+   {
+    "commit": "10d072a320c885e2e805ef2e47fe7a2ebde68abc",
+    "repo": "https://github.com/sudo-project/sudo"
+   }
+  ],
+  "fixes": {
+   ">= 1.8.2 and < 1.8.32": {
+    "released": "2021-02-09",
+    "source": "https://www.sudo.ws/dist/",
+    "version": "1.8.32"
+   },
+   ">= 1.9.0 and < 1.9.5": {
+    "released": "2021-01-09",
+    "source": "https://www.sudo.ws/dist/",
+    "version": "1.9.5"
+   }
+  },
+  "published": "2021-01-26"
+ },
+ "CVE-2021-3493": {
+  "fix_commits": [],
+  "fixes": {},
+  "published": "2021-04-17"
+ },
+ "CVE-2021-41773": {
+  "fix_commits": [],
+  "fixes": {},
+  "published": "2021-10-05"
+ },
+ "CVE-2021-42013": {
+  "fix_commits": [],
+  "fixes": {},
+  "published": "2021-10-07"
+ },
+ "CVE-2022-0185": {
+  "fix_commits": [
+   {
+    "commit": "722d94847de29310e8aa03fcbdb41fc92c521756",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 5.1 and < 5.4.173": {
+    "released": "2022-01-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.173"
+   },
+   ">= 5.11 and < 5.15.16": {
+    "released": "2022-01-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.16"
+   },
+   ">= 5.16 and < 5.16.2": {
+    "released": "2022-01-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.16.2"
+   },
+   ">= 5.5 and < 5.10.93": {
+    "released": "2022-01-20",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.93"
+   }
+  },
+  "published": "2022-02-11"
+ },
+ "CVE-2022-0492": {
+  "fix_commits": [
+   {
+    "commit": "24f6008564183aa120d07c03d9289519c2fe02af",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.24 and < 4.9.301": {
+    "released": "2022-02-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.9.301"
+   },
+   ">= 4.10 and < 4.14.266": {
+    "released": "2022-02-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.266"
+   },
+   ">= 4.15 and < 4.19.229": {
+    "released": "2022-02-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.229"
+   },
+   ">= 4.20 and < 5.4.177": {
+    "released": "2022-02-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.177"
+   },
+   ">= 5.11 and < 5.15.20": {
+    "released": "2022-02-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.20"
+   },
+   ">= 5.16 and < 5.16.6": {
+    "released": "2022-02-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.16.6"
+   },
+   ">= 5.5 and < 5.10.97": {
+    "released": "2022-02-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.97"
+   }
+  },
+  "published": "2022-03-03"
+ },
+ "CVE-2022-0847": {
+  "fix_commits": [],
+  "fixes": {
+   ">= 5.15 and < 5.15.25": {
+    "released": "2022-02-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.25"
+   },
+   ">= 5.16 and < 5.16.11": {
+    "released": "2022-02-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.16.11"
+   },
+   ">= 5.8 and < 5.10.102": {
+    "released": "2022-02-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.102"
+   }
+  },
+  "published": "2022-03-10"
+ },
+ "CVE-2022-0995": {
+  "fix_commits": [
+   {
+    "commit": "93ce93587d36493f2f86921fa79921b3cba63fbb",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 5.11 and < 5.15.29": {
+    "released": "2022-03-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.29"
+   },
+   ">= 5.16 and < 5.16.5": {
+    "released": "2022-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.16.5"
+   },
+   ">= 5.8 and < 5.10.106": {
+    "released": "2022-03-16",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.106"
+   }
+  },
+  "published": "2022-03-25"
+ },
+ "CVE-2022-2586": {
+  "fix_commits": [
+   {
+    "commit": "568035b01cfb107af8d2e4bd2fb9aea22cf5b868",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 3.16 and < 4.14.316": {
+    "released": "2023-05-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.316"
+   },
+   ">= 4.15 and < 4.19.256": {
+    "released": "2022-08-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.256"
+   },
+   ">= 4.20 and < 5.4.211": {
+    "released": "2022-08-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.211"
+   },
+   ">= 5.11 and < 5.15.61": {
+    "released": "2022-08-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.61"
+   },
+   ">= 5.16 and < 5.18.18": {
+    "released": "2022-08-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.18.18"
+   },
+   ">= 5.19 and < 5.19.2": {
+    "released": "2022-08-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.19.2"
+   },
+   ">= 5.5 and < 5.10.137": {
+    "released": "2022-08-21",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.137"
+   }
+  },
+  "published": "2024-01-08"
+ },
+ "CVE-2023-0266": {
+  "fix_commits": [
+   {
+    "commit": "becf9e5d553c2389d857a3c178ce80fdb34a02e1",
+    "repo": "https://github.com/torvalds/linux"
+   },
+   {
+    "commit": "56b88b50565cd8b946a2d00b0c83927b7ebb055e",
+    "repo": "https://github.com/torvalds/linux"
+   }
+  ],
+  "fixes": {
+   ">= 4.14 and < 4.14.303": {
+    "released": "2023-01-18",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.14.303"
+   },
+   ">= 4.15 and < 4.19.270": {
+    "released": "2023-01-18",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.270"
+   },
+   ">= 4.20 and < 5.4.229": {
+    "released": "2023-01-18",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.229"
+   },
+   ">= 5.11 and < 5.15.88": {
+    "released": "2023-01-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.88"
+   },
+   ">= 5.16 and < 6.1.6": {
+    "released": "2023-01-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.6"
+   },
+   ">= 5.5 and < 5.10.163": {
+    "released": "2023-01-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.163"
+   }
+  },
+  "published": "2023-01-30"
+ },
+ "CVE-2023-0386": {
+  "fix_commits": [
+   {
+    "commit": "4f11ada10d0ad3fd53e2bd67806351de63a4f9c3",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 5.11 and < 5.15.91": {
+    "released": "2023-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.91"
+   },
+   ">= 5.16 and < 6.1.9": {
+    "released": "2023-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.9"
+   }
+  },
+  "published": "2023-03-22"
+ },
+ "CVE-2023-4911": {
+  "fix_commits": [
+   {
+    "commit": "ef321e23c20eebc6d6fb4044425c00e6df27b05f",
+    "repo": "https://github.com/bminor/glibc"
+   },
+   {
+    "commit": "ef321e23c20eebc6d6fb4044425c00e6df27b05f",
+    "repo": "https://sourceware.org/git/glibc.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.34 and < 2.39": {
+    "released": "2024-01-31",
+    "source": "https://ftp.gnu.org/gnu/glibc/",
+    "version": "2.39"
+   }
+  },
+  "published": "2023-10-03"
+ },
+ "CVE-2024-1086": {
+  "fix_commits": [
+   {
+    "commit": "e8f897f4afef0031fe618a8e94127a0934896aba",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   },
+   {
+    "commit": "f342de4e2f33e0e39165d8639387aa6c19dff660",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 3.15 and < 5.15.149": {
+    "released": "2024-02-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.149"
+   },
+   ">= 6.1 and < 6.1.76": {
+    "released": "2024-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.76"
+   },
+   ">= 6.2 and < 6.6.15": {
+    "released": "2024-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.15"
+   },
+   ">= 6.7 and < 6.7.3": {
+    "released": "2024-02-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.7.3"
+   }
+  },
+  "published": "2024-01-31"
+ },
+ "CVE-2024-38474": {
+  "fix_commits": [
+   {
+    "commit": "15e7241fa52e86096ee061e1b7fca0cd8d6f53ee",
+    "repo": "https://github.com/apache/httpd"
+   }
+  ],
+  "fixes": {
+   ">= 2.4.0 and < 2.4.60": {
+    "released": "2024-07-01",
+    "source": "https://httpd.apache.org/security/vulnerabilities_24.html",
+    "version": "2.4.60"
+   }
+  },
+  "published": "2024-07-01"
+ },
+ "CVE-2024-38475": {
+  "fix_commits": [
+   {
+    "commit": "15e7241fa52e86096ee061e1b7fca0cd8d6f53ee",
+    "repo": "https://github.com/apache/httpd"
+   },
+   {
+    "commit": "9a6157d1e2f7ab15963020381054b48782bc18cf",
+    "repo": "https://github.com/apache/httpd"
+   }
+  ],
+  "fixes": {
+   ">= 2.4.0 and < 2.4.60": {
+    "released": "2024-07-01",
+    "source": "https://httpd.apache.org/security/vulnerabilities_24.html",
+    "version": "2.4.60"
+   }
+  },
+  "published": "2024-07-01"
+ },
+ "CVE-2024-4577": {
+  "fix_commits": [
+   {
+    "commit": "fc4973fb0dfae6085742868b8f0f05163e150a0c",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "40298a988fca728ddc47316938da61e0f768c872",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "ce51bfac759dedac1537f4d5666dcd33fbc4a281",
+    "repo": "https://github.com/php/php-src"
+   }
+  ],
+  "fixes": {
+   ">= 8.1.0 and < 8.1.29": {
+    "released": null,
+    "source": null,
+    "version": "8.1.29"
+   },
+   ">= 8.2.0 and < 8.2.20": {
+    "released": null,
+    "source": null,
+    "version": "8.2.20"
+   },
+   ">= 8.3.0 and < 8.3.8": {
+    "released": null,
+    "source": null,
+    "version": "8.3.8"
+   }
+  },
+  "published": "2024-06-09"
+ },
+ "CVE-2024-50302": {
+  "fix_commits": [
+   {
+    "commit": "e7ea60184e1e88a3c9e437b3265cbb6439aa7e26",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "3f9e88f2672c4635960570ee9741778d4135ecf5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "d7dc68d82ab3fcfc3f65322465da3d7031d4ab46",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "05ade5d4337867929e7ef664e7ac8e0c734f1aaf",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "1884ab3d22536a5c14b17c78c2ce76d1734e8b0b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "9d9f5c75c0c7f31766ec27d90f7a6ac673193191",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "492015e6249fbcd42138b49de3c588d826dd9648",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "177f25d1292c7e16e1199b39c85480f7f8815552",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 3.12 and < 4.19.324": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.324"
+   },
+   ">= 4.20 and < 5.4.286": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.286"
+   },
+   ">= 5.11 and < 5.15.172": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.172"
+   },
+   ">= 5.16 and < 6.1.117": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.117"
+   },
+   ">= 5.5 and < 5.10.230": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.230"
+   },
+   ">= 6.2 and < 6.6.61": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.61"
+   },
+   ">= 6.7 and < 6.11.8": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.11.8"
+   }
+  },
+  "published": "2024-11-19"
+ },
+ "CVE-2024-53104": {
+  "fix_commits": [
+   {
+    "commit": "95edf13a48e75dc2cc5b0bc57bf90d6948a22fe8",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "684022f81f128338fe3587ec967459669a1204ae",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "faff5bbb2762c44ec7426037b3000e77a11d6773",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "467d84dc78c9abf6b217ada22b3fdba336262e29",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "beced2cb09b58c1243733f374c560a55382003d6",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "575a562f7a3ec2d54ff77ab6810e3fbceef2a91d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "622ad10aae5f5e03b7927ea95f7f32812f692bb5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "1ee9d9122801eb688783acd07791f2906b87cb4f",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "ecf2b43018da9579842c774b7f35dbe11b5c38dd",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.26 and < 4.19.324": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.324"
+   },
+   ">= 4.20 and < 5.4.286": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.286"
+   },
+   ">= 5.11 and < 5.15.172": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.172"
+   },
+   ">= 5.16 and < 6.1.117": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.117"
+   },
+   ">= 5.5 and < 5.10.230": {
+    "released": "2024-11-17",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.230"
+   },
+   ">= 6.12 and < 6.12.1": {
+    "released": "2024-11-22",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.1"
+   },
+   ">= 6.2 and < 6.6.61": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.61"
+   },
+   ">= 6.7 and < 6.11.8": {
+    "released": "2024-11-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.11.8"
+   }
+  },
+  "published": "2024-12-02"
+ },
+ "CVE-2024-53150": {
+  "fix_commits": [
+   {
+    "commit": "a632bdcb359fd8145e86486ff8612da98e239acd",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "45a92cbc88e4013bfed7fd2ccab3ade45f8e896b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "ab011f7439d9bbfd34fd3b9cef4b2d6d952c9bb9",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "da13ade87a12dd58829278bc816a61bea06a56a9",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "74cb86e1006c5437b1d90084d22018da30fddc77",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "ea0fa76f61cf8e932d1d26e6193513230816e11d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "096bb5b43edf755bc4477e64004fa3a20539ec2f",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "a3dd4d63eeb452cfb064a13862fb376ab108f6a6",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   "< 5.4.287": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.287"
+   },
+   ">= 5.11 and < 5.15.174": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.174"
+   },
+   ">= 5.16 and < 6.1.120": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.120"
+   },
+   ">= 5.5 and < 5.10.231": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.231"
+   },
+   ">= 6.12 and < 6.12.2": {
+    "released": "2024-12-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.2"
+   },
+   ">= 6.2 and < 6.6.64": {
+    "released": "2024-12-09",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.64"
+   },
+   ">= 6.7 and < 6.11.11": {
+    "released": "2024-12-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.11.11"
+   }
+  },
+  "published": "2024-12-24"
+ },
+ "CVE-2024-53197": {
+  "fix_commits": [
+   {
+    "commit": "0b4ea4bfe16566b84645ded1403756a2dc4e0f19",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "9b8460a2a7ce478e0b625af7c56d444dc24190f7",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "62dc01c83fa71e10446ee4c31e0e3d5d1291e865",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "9887d859cd60727432a01564e8f91302d361b72b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "920a369a9f014f10ec282fd298d0666129379f1b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "b8f8b81dabe52b413fe9e062e8a852c48dd0680d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "379d3b9799d9da953391e973b934764f01e03960",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "b521b53ac6eb04e41c03f46f7fe452e4d8e9bcca",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "b909df18ce2a998afef81d58bbd1a05dc0788c40",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.12 and < 4.19.325": {
+    "released": "2024-12-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v4.x/",
+    "version": "4.19.325"
+   },
+   ">= 4.20 and < 5.4.287": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.287"
+   },
+   ">= 5.11 and < 5.15.174": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.174"
+   },
+   ">= 5.16 and < 6.1.120": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.120"
+   },
+   ">= 5.5 and < 5.10.231": {
+    "released": "2024-12-14",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.231"
+   },
+   ">= 6.12 and < 6.12.2": {
+    "released": "2024-12-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.2"
+   },
+   ">= 6.2 and < 6.6.64": {
+    "released": "2024-12-09",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.64"
+   },
+   ">= 6.7 and < 6.11.11": {
+    "released": "2024-12-05",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.11.11"
+   }
+  },
+  "published": "2024-12-27"
+ },
+ "CVE-2025-32463": {
+  "fix_commits": [
+   {
+    "commit": "84e7ca6752a2d3a32452adee177d1f57421dd814",
+    "repo": "https://github.com/sudo-project/sudo"
+   }
+  ],
+  "fixes": {
+   ">= 1.9.14 and < 1.9.17": {
+    "released": "2025-06-18",
+    "source": "https://www.sudo.ws/dist/",
+    "version": "1.9.17"
+   }
+  },
+  "published": "2025-06-30"
+ },
+ "CVE-2025-38352": {
+  "fix_commits": [
+   {
+    "commit": "78a4b8e3795b31dae58762bc091bb0f4f74a2200",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "c076635b3a42771ace7d276de8dc3bc76ee2ba1b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "2f3daa04a9328220de46f0d5c919a6c0073a9f0b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "764a7a5dfda23f69919441f2eac2a83e7db6e5bb",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "2c72fe18cc5f9f1750f5bc148cf1c94c29e106ff",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "c29d5318708e67ac13c1b6fc1007d179fb65b4d7",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "460188bc042a3f40f72d34b9f7fc6ee66b0b757b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "f90fff1e152dedf52b932240ebbd670d83330eca",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.36 and < 5.4.295": {
+    "released": "2025-06-27",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.4.295"
+   },
+   ">= 5.11 and < 5.15.186": {
+    "released": "2025-06-27",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.186"
+   },
+   ">= 5.16 and < 6.1.142": {
+    "released": "2025-06-27",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.142"
+   },
+   ">= 5.5 and < 5.10.239": {
+    "released": "2025-06-27",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.239"
+   },
+   ">= 6.13 and < 6.15.3": {
+    "released": "2025-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.15.3"
+   },
+   ">= 6.2 and < 6.6.94": {
+    "released": "2025-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.94"
+   },
+   ">= 6.7 and < 6.12.34": {
+    "released": "2025-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.34"
+   }
+  },
+  "published": "2025-07-22"
+ },
+ "CVE-2025-39682": {
+  "fix_commits": [
+   {
+    "commit": "2902c3ebcca52ca845c03182000e8d71d3a5196f",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "c09dd3773b5950e9cfb6c9b9a5f6e36d06c62677",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "3439c15ae91a517cf3c650ea15a8987699416ad9",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "29c0ce3c8cdb6dc5d61139c937f34cb888a6f42e",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "62708b9452f8eb77513115b17c4f8d1a22ebf843",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 6.0 and < 6.1.149": {
+    "released": "2025-08-28",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.149"
+   },
+   ">= 6.13 and < 6.16.4": {
+    "released": "2025-08-28",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.16.4"
+   },
+   ">= 6.2 and < 6.6.103": {
+    "released": "2025-08-28",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.103"
+   },
+   ">= 6.7 and < 6.12.44": {
+    "released": "2025-08-28",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.44"
+   }
+  },
+  "published": "2025-09-05"
+ },
+ "CVE-2025-39964": {
+  "fix_commits": [
+   {
+    "commit": "0f28c4adbc4a97437874c9b669fd7958a8c6d6ce",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "e4c1ec11132ec466f7362a95f36a506ce4dc08c9",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "1f323a48e9b5ebfe6dc7d130fdf5c3c0e92a07c8",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "7c4491b5644e3a3708f3dbd7591be0a570135b84",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "9aee87da5572b3a14075f501752e209801160d3d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "45bcf60fe49b37daab1acee57b27211ad1574042",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "1b34cbbf4f011a121ef7b2d7d6e6920a036d5285",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 2.6.38 and < 5.10.245": {
+    "released": "2025-10-02",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.245"
+   },
+   ">= 5.11 and < 5.15.194": {
+    "released": "2025-10-02",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.194"
+   },
+   ">= 5.16 and < 6.1.154": {
+    "released": "2025-09-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.154"
+   },
+   ">= 6.13 and < 6.16.9": {
+    "released": "2025-09-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.16.9"
+   },
+   ">= 6.2 and < 6.6.108": {
+    "released": "2025-09-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.108"
+   },
+   ">= 6.7 and < 6.12.49": {
+    "released": "2025-09-25",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.49"
+   }
+  },
+  "published": "2025-10-13"
+ },
+ "CVE-2026-109618": {
+  "fix_commits": [
+   {
+    "commit": "09a9f29a0402bb87bb448cb2e3149ccbec1699c6",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "5ba6ad519229ac09fc4fc74155c76bdca69ae0de",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "00d8bae801541db0d95a698e108bb4b1b273fe6e",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "136e049ac10b032c83018e65b63b6df858943750",
+    "repo": "https://github.com/php/php-src"
+   }
+  ],
+  "fixes": {
+   ">= 7.3.0 and < 8.2.35": {
+    "released": null,
+    "source": null,
+    "version": "8.2.35"
+   },
+   ">= 8.3.0 and < 8.3.36": {
+    "released": null,
+    "source": null,
+    "version": "8.3.36"
+   },
+   ">= 8.4.0 and < 8.4.27": {
+    "released": null,
+    "source": null,
+    "version": "8.4.27"
+   },
+   ">= 8.5.0 and < 8.5.12": {
+    "released": null,
+    "source": null,
+    "version": "8.5.12"
+   }
+  },
+  "published": "2026-10-21"
+ },
+ "CVE-2026-109619": {
+  "fix_commits": [
+   {
+    "commit": "09a9f29a0402bb87bb448cb2e3149ccbec1699c6",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "5ba6ad519229ac09fc4fc74155c76bdca69ae0de",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "00d8bae801541db0d95a698e108bb4b1b273fe6e",
+    "repo": "https://github.com/php/php-src"
+   },
+   {
+    "commit": "136e049ac10b032c83018e65b63b6df858943750",
+    "repo": "https://github.com/php/php-src"
+   }
+  ],
+  "fixes": {
+   ">= 5.4.0 and < 8.2.35": {
+    "released": null,
+    "source": null,
+    "version": "8.2.35"
+   },
+   ">= 8.3.0 and < 8.3.36": {
+    "released": null,
+    "source": null,
+    "version": "8.3.36"
+   },
+   ">= 8.4.0 and < 8.4.27": {
+    "released": null,
+    "source": null,
+    "version": "8.4.27"
+   },
+   ">= 8.5.0 and < 8.5.12": {
+    "released": null,
+    "source": null,
+    "version": "8.5.12"
+   }
+  },
+  "published": "2026-10-21"
+ },
+ "CVE-2026-123158": {
+  "fix_commits": [
+   {
+    "commit": "4353fdc43ef646c43a8dda7025cc1a898caf1482",
+    "repo": "https://github.com/openssh/openssh-portable"
+   }
+  ],
+  "fixes": {
+   "< 10.6": {
+    "released": "2026-10-06",
+    "source": "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/",
+    "version": "10.6"
+   }
+  },
+  "published": "2026-11-05"
+ },
+ "CVE-2026-31431": {
+  "fix_commits": [
+   {
+    "commit": "893d22e0135fa394db81df88697fba6032747667",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "19d43105a97be0810edbda875f2cd03f30dc130c",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "961cfa271a918ad4ae452420e7c303149002875b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "3115af9644c342b356f3f07a4dd1c8905cd9a6fc",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "8b88d99341f139e23bdeb1027a2a3ae10d341d82",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "fafe0fa2995a0f7073c1c358d7d3145bcc9aedd8",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "ce42ee423e58dffa5ec03524054c9d8bfd4f6237",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "a664bf3d603dc3bdcf9ae47cc21e0daec706d7a5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 4.14 and < 5.10.254": {
+    "released": "2026-04-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.254"
+   },
+   ">= 5.11 and < 5.15.204": {
+    "released": "2026-04-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.204"
+   },
+   ">= 5.16 and < 6.1.170": {
+    "released": "2026-04-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.170"
+   },
+   ">= 6.13 and < 6.18.22": {
+    "released": "2026-04-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.18.22"
+   },
+   ">= 6.19 and < 6.19.12": {
+    "released": "2026-04-11",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.19.12"
+   },
+   ">= 6.2 and < 6.6.137": {
+    "released": "2026-04-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.137"
+   },
+   ">= 6.7 and < 6.12.85": {
+    "released": "2026-04-30",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.85"
+   }
+  },
+  "published": "2026-04-22"
+ },
+ "CVE-2026-46300": {
+  "fix_commits": [
+   {
+    "commit": "3599e6b3cc1ada96883d496a50a210d3afbb6987",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "2f2b16022a2e10ca7bccfb98db5ed2ec0f72641c",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "9d3e5fd19fe1063bf607219e8562fbd567b8e8d5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "78bf6b6bb19541d19fbda6242e7cfe2c682763c0",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "760e1addc27ba1a7beb4a0a7e8b3e9ec49e7a34e",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "3bd9e113d50034db99d7ef69fd8e5242d15e414a",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "3884358a9286b17f389a72b1426fc4547c23c111",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "f84eca5817390257cef78013d0112481c503b4a3",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 3.9 and <= 5.10.257": {
+    "released": "2026-06-01",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.258"
+   },
+   ">= 5.11 and < 5.15.208": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.208"
+   },
+   ">= 5.16 and < 6.1.174": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.174"
+   },
+   ">= 6.13 and < 6.18.33": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.18.33"
+   },
+   ">= 6.19 and < 7.0.10": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/",
+    "version": "7.0.10"
+   },
+   ">= 6.2 and < 6.6.141": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.141"
+   },
+   ">= 6.7 and < 6.12.91": {
+    "released": "2026-05-23",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.91"
+   }
+  },
+  "published": "2026-05-23"
+ },
+ "CVE-2026-52910": {
+  "fix_commits": [
+   {
+    "commit": "08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "fec41484e7c2aa7ded44c541bba98872be937754",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "c3e3fddda6b5d9ba505d218b4055e7d8a282ac57",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "f8b8f1d4bb76098e87b8269a0631019648330e6d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "298db6167f81e9c470a57cf652e4e47757b4293e",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "87dfb977bdb6eaa47e9993a34e18f44970f88b1f",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "90e47dc5c572d1c73971ac51c7428803f42b78eb",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "18fc650ccd7fe3376eca89203668cfb8268f60df",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 4.5 and < 5.10.259": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.259"
+   },
+   ">= 5.11 and < 5.15.210": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.210"
+   },
+   ">= 5.16 and < 6.1.176": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.176"
+   },
+   ">= 6.13 and < 6.18.36": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.18.36"
+   },
+   ">= 6.19 and < 7.0.13": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/",
+    "version": "7.0.13"
+   },
+   ">= 6.2 and < 6.6.143": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.143"
+   },
+   ">= 6.7 and < 6.12.94": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.94"
+   }
+  },
+  "published": "2026-06-19"
+ },
+ "CVE-2026-53266": {
+  "fix_commits": [
+   {
+    "commit": "bf84ad7c7a9ede46e31afaa41a1ba06a159e8c87",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "76280b78cc9f23bdc6438e10ad6dff148ef8375b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "b7e91939ba9be805a62a257fa4e227dffbb88fa0",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "afd64b59c3de9bbbdd3759e834fdc55cda716e0b",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "153ea96c806aea395daba907a4f88480b6ad5093",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "b18675263db1147c8e1cab625400c13a0d87bd2d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "c9b5ff59feffb92a147a84a5aa28acd2cb8ff4c5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "67ba971ae02514d85818fe0c32549ab4bfa3bf49",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 5.11 and < 5.15.210": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.15.210"
+   },
+   ">= 5.16 and < 6.1.176": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.176"
+   },
+   ">= 5.4.73 and < 5.5": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.259"
+   },
+   ">= 5.8.17 and < 5.9": {
+    "note": "this series never got the fix; its first upstream release",
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.259"
+   },
+   ">= 5.9.2 and < 5.10.259": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v5.x/",
+    "version": "5.10.259"
+   },
+   ">= 6.13 and < 6.18.36": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.18.36"
+   },
+   ">= 6.19 and < 7.0.13": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/",
+    "version": "7.0.13"
+   },
+   ">= 6.2 and < 6.6.143": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.143"
+   },
+   ">= 6.7 and < 6.12.94": {
+    "released": "2026-06-19",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.94"
+   }
+  },
+  "published": "2026-06-25"
+ },
+ "CVE-2026-53362": {
+  "fix_commits": [
+   {
+    "commit": "14200d435af9a9eeb444f529fc2f689a236b7962",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "65fb14cbebb0cd0eff903a22d33537ddc8b95769",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "46f201f8b4c39633a1fa3dc12459f506d470993d",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "6374fb9edf72c67a118a2c214a0dddd04c921e0a",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "e9eacf19281ea2498b36291b56c9606118c2d74e",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   },
+   {
+    "commit": "736b380e28d0480c7bc3e022f1950f31fe53a7c5",
+    "repo": "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+   }
+  ],
+  "fixes": {
+   ">= 6.0 and < 6.1.177": {
+    "released": "2026-07-04",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.1.177"
+   },
+   ">= 6.13 and < 6.18.38": {
+    "released": "2026-07-04",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.18.38"
+   },
+   ">= 6.19 and < 7.1.3": {
+    "released": "2026-07-04",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/",
+    "version": "7.1.3"
+   },
+   ">= 6.2 and < 6.6.144": {
+    "released": "2026-07-04",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.6.144"
+   },
+   ">= 6.7 and < 6.12.95": {
+    "released": "2026-07-04",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+    "version": "6.12.95"
+   }
+  },
+  "published": "2026-07-04"
+ },
+ "_about": "First fixed version, its upstream release date and the CVE's publication date for each CISA KEV CVE in kev_rules.json. Versions and dates come from each project's download listing; publication dates and fix commits come from OSV.dev (https://osv.dev, CC-BY 4.0)."
+}
