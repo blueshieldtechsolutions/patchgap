@@ -9,6 +9,16 @@ actually ships in that build. It checks the code is really there, not just the
 version number: a USB-audio kernel bug doesn't count against a camera whose kernel
 was built without that driver.
 
+Try it now. It needs Python 3.9 or newer, with nothing to install and no account:
+
+```
+git clone https://github.com/blueshieldtechsolutions/patchgap
+cd patchgap
+python3 -m patchgap lookup asus rt-ax88u
+```
+
+Once it's [installed](#install-and-test):
+
 ```
 patchgap lookup asus rt-ax88u          # look a device up in the sample index
 patchgap scan firmware.bin             # unpack a firmware file on your machine
@@ -170,7 +180,8 @@ Colima, `colima ssh -- sudo sh -c 'sync; fstrim /var/lib/docker'` gives the spac
 ```
 git clone https://github.com/blueshieldtechsolutions/patchgap
 cd patchgap
-pip install -e .                     # or: python3 -m patchgap ...
+python3 -m venv .venv
+.venv/bin/python -m pip install .    # then run .venv/bin/patchgap
 python3 -m unittest discover -s tests
 ```
 
