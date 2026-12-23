@@ -168,6 +168,8 @@ On a Mac, scans unpack inside Docker's own disk, whose file grows but does not s
 Colima, `colima ssh -- sudo sh -c 'sync; fstrim /var/lib/docker'` gives the space back.
 
 ```
+git clone https://github.com/blueshieldtechsolutions/patchgap
+cd patchgap
 pip install -e .                     # or: python3 -m patchgap ...
 python3 -m unittest discover -s tests
 ```
